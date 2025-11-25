@@ -1,0 +1,9 @@
+review_text,star_rating,sentiment_label
+"Amazing product, worked exactly as expected and arrived early.",5,positive
+"Terrible quality, broke after one use. Very disappointed.",1,negative
+"Pretty good overall, does the job but could be cheaper.",4,positive
+"Not what I expected, the description was misleading.",2,negative
+"Average experience, nothing special but not awful either.",3,neutral
+"Loved it, will definitely buy again!",5,positive
+"Stopped working after a week, wouldn't recommend.",1,negative
+"Great value for the price, super happy with this purchase.",5,positive

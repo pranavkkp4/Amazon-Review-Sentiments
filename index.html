@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Amazon Review Sentiment: Applied NLP Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Amazon Review Sentiment</h1>
+      <p class="subtitle">End-to-End NLP Pipeline for Product Review Understanding</p>
+      <p class="tagline">
+        An applied science project using real-world Amazon-style product reviews to predict sentiment and star ratings.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Overview</h2>
+      <p>
+        <strong>Amazon Review Sentiment</strong> is an end-to-end natural language processing (NLP) project
+        that predicts sentiment and rating from product reviews. It mirrors the kind of applied science work
+        done at large scale inside e-commerce systems: cleaning noisy text, extracting features, training models,
+        and evaluating their performance on realistic tasks.
+      </p>
+    </section>
+
+    <section>
+      <h2>Problem Statement</h2>
+      <p>
+        Given a corpus of product reviews, can we automatically infer how satisfied the customer was?
+        In this project, we treat this as:
+      </p>
+      <ul>
+        <li>A <strong>sentiment classification</strong> task (positive / negative / neutral)</li>
+        <li>A <strong>rating prediction</strong> task (regressing or classifying 1–5 star ratings)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Pipeline</h2>
+      <ol>
+        <li>Load raw review text and associated star ratings from a CSV file.</li>
+        <li>Clean text (lowercasing, basic tokenization, stopword handling).</li>
+        <li>Convert text to TF–IDF features using scikit-learn.</li>
+        <li>Train baseline models (Logistic Regression, Linear SVM, Random Forest).</li>
+        <li>Evaluate using accuracy, F1-score, and macro-averaged metrics.</li>
+        <li>Inspect feature weights and error cases for interpretation.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Sample Data</h2>
+      <p>
+        This repository includes a tiny synthetic sample file,
+        <code>data/amazon_reviews_sample.csv</code>, so everything runs out-of-the-box.
+        For more realistic experiments, you can plug in any public Amazon review dataset
+        (e.g., subsets from the Stanford SNAP or Kaggle Amazon Reviews data) using the same columns.
+      </p>
+      <div class="image-wrapper">
+        <img src="assets/sentiment_distribution.png" alt="Sample sentiment distribution plot" />
+      </div>
+    </section>
+
+    <section>
+      <h2>Repository Structure</h2>
+      <pre><code>amazon-review-sentiment-ml/
+├── index.html              # Project landing page (for GitHub Pages)
+├── README.md               # Full technical overview
+├── assets/
+│   ├── style.css           # Minimal styling for the page
+│   └── sentiment_distribution.png
+├── data/
+│   └── amazon_reviews_sample.csv
+└── src/
+    ├── preprocess.py       # Text cleaning and TF–IDF feature extraction
+    ├── train_models.py     # Model training & evaluation
+    └── utils.py            # Shared helpers
+</code></pre>
+    </section>
+
+    <section>
+      <h2>How to Reproduce the Experiments</h2>
+      <ol>
+        <li>Clone the repository.</li>
+        <li>Create a Python environment and install dependencies listed in <code>README.md</code>.</li>
+        <li>Optionally replace <code>data/amazon_reviews_sample.csv</code> with a larger public Amazon review dataset.</li>
+        <li>Run <code>src/preprocess.py</code> to build TF–IDF features.</li>
+        <li>Run <code>src/train_models.py</code> to train and evaluate baseline NLP models.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Relevance to Applied Science</h2>
+      <p>
+        This project reflects the end-to-end workflow of an applied scientist:
+      </p>
+      <ul>
+        <li>Framing a real business question as measurable ML tasks.</li>
+        <li>Designing a text processing and feature extraction pipeline.</li>
+        <li>Training and evaluating multiple models with clear metrics.</li>
+        <li>Communicating design decisions and results in a reproducible repository.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Pranav Kumar Kaliaperumal</p>
+  </footer>
+</body>
+</html>
